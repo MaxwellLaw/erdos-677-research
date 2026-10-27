@@ -28,3 +28,11 @@ import LcmSix.GramBounds
 import LcmSix.GramCertificates
 import LcmSix.HeightGram
 import LcmSix.HeightLowerBound
+import LcmSix.PointArithmetic
+import LcmSix.LocalSmall
+import LcmSix.LocalPrime
+import LcmSix.LocalNormalization
+import LcmSix.LocalPrimeBridge
+import LcmSix.LocalSupport
+import LcmSix.StrongGcd
+import LcmSix.StrongHeight

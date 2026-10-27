@@ -1,0 +1,363 @@
+{
+  "checked_at_utc": "2026-10-27T14:07:10.171820+00:00",
+  "review_type": "Internal source/semantic review and independent direct arithmetic review. The initial residue/prime review did not compile Lean; compilation and kernel checks for the later height extension are recorded separately below.",
+  "verdict": "PASS: no mathematical or scope defect found",
+  "source_hashes": {
+    "LcmSix/LocalSmall.lean": "d2abe2e74e3d360f7ac3408516fb303fdcd878ebb51b0bb9a393d7764b071c3d",
+    "scripts/export_local_small.py": "3f199b4f7a6c7f3cff2889b8b86076acd2131981f7be99594e783653d868bfb6",
+    "LcmSix/LocalPrime.lean": "d6938398ac5a7917c2459710539fc1f8b3e134da3d5f4b535fa3253f5e8148d2",
+    "cas/saturation/small_height_certificate.json": "61dbc9566c9dee8a3e3cbfcbf5b34ca0c746e2a0dea4fba838d74a19730c5075"
+  },
+  "square_masks": [
+    {
+      "modulus": 27,
+      "residue_count": 27,
+      "square_count": 11,
+      "full_square_coverage": true,
+      "mask_exactly_square_set": true,
+      "high_unused_bits": false
+    },
+    {
+      "modulus": 32,
+      "residue_count": 32,
+      "square_count": 7,
+      "full_square_coverage": true,
+      "mask_exactly_square_set": true,
+      "high_unused_bits": false
+    },
+    {
+      "modulus": 125,
+      "residue_count": 125,
+      "square_count": 53,
+      "full_square_coverage": true,
+      "mask_exactly_square_set": true,
+      "high_unused_bits": false
+    },
+    {
+      "modulus": 128,
+      "residue_count": 128,
+      "square_count": 23,
+      "full_square_coverage": true,
+      "mask_exactly_square_set": true,
+      "high_unused_bits": false
+    },
+    {
+      "modulus": 243,
+      "residue_count": 243,
+      "square_count": 92,
+      "full_square_coverage": true,
+      "mask_exactly_square_set": true,
+      "high_unused_bits": false
+    },
+    {
+      "modulus": 2187,
+      "residue_count": 2187,
+      "square_count": 821,
+      "full_square_coverage": true,
+      "mask_exactly_square_set": true,
+      "high_unused_bits": false
+    }
+  ],
+  "small_exclusions": [
+    {
+      "branch": "Branch1_2",
+      "modulus": 32,
+      "abc": [
+        -1,
+        -65,
+        261
+      ],
+      "all_x_tested": 32,
+      "eligible_x": 16,
+      "common_FG_roots": 0,
+      "eligible_common_roots": [],
+      "matches_source_bound_plus_one": true
+    },
+    {
+      "branch": "Branch1_2",
+      "modulus": 27,
+      "abc": [
+        -1,
+        -65,
+        261
+      ],
+      "all_x_tested": 27,
+      "eligible_x": 20,
+      "common_FG_roots": 0,
+      "eligible_common_roots": [],
+      "matches_source_bound_plus_one": true
+    },
+    {
+      "branch": "Branch1_5",
+      "modulus": 128,
+      "abc": [
+        -1,
+        -408,
+        6912
+      ],
+      "all_x_tested": 128,
+      "eligible_x": 47,
+      "common_FG_roots": 0,
+      "eligible_common_roots": [],
+      "matches_source_bound_plus_one": true
+    },
+    {
+      "branch": "Branch1_5",
+      "modulus": 27,
+      "abc": [
+        -1,
+        -408,
+        6912
+      ],
+      "all_x_tested": 27,
+      "eligible_x": 20,
+      "common_FG_roots": 0,
+      "eligible_common_roots": [],
+      "matches_source_bound_plus_one": true
+    },
+    {
+      "branch": "Branch1_5",
+      "modulus": 125,
+      "abc": [
+        -1,
+        -408,
+        6912
+      ],
+      "all_x_tested": 125,
+      "eligible_x": 75,
+      "common_FG_roots": 0,
+      "eligible_common_roots": [],
+      "matches_source_bound_plus_one": true
+    },
+    {
+      "branch": "Branch1_10",
+      "modulus": 32,
+      "abc": [
+        1,
+        -1633,
+        97763
+      ],
+      "all_x_tested": 32,
+      "eligible_x": 16,
+      "common_FG_roots": 0,
+      "eligible_common_roots": [],
+      "matches_source_bound_plus_one": true
+    },
+    {
+      "branch": "Branch1_10",
+      "modulus": 2187,
+      "abc": [
+        1,
+        -1633,
+        97763
+      ],
+      "all_x_tested": 2187,
+      "eligible_x": 767,
+      "common_FG_roots": 0,
+      "eligible_common_roots": [],
+      "matches_source_bound_plus_one": true
+    },
+    {
+      "branch": "Branch1_10",
+      "modulus": 125,
+      "abc": [
+        1,
+        -1633,
+        97763
+      ],
+      "all_x_tested": 125,
+      "eligible_x": 75,
+      "common_FG_roots": 0,
+      "eligible_common_roots": [],
+      "matches_source_bound_plus_one": true
+    },
+    {
+      "branch": "Branch2_5",
+      "modulus": 32,
+      "abc": [
+        1,
+        -1633,
+        32963
+      ],
+      "all_x_tested": 32,
+      "eligible_x": 16,
+      "common_FG_roots": 0,
+      "eligible_common_roots": [],
+      "matches_source_bound_plus_one": true
+    },
+    {
+      "branch": "Branch2_5",
+      "modulus": 243,
+      "abc": [
+        1,
+        -1633,
+        32963
+      ],
+      "all_x_tested": 243,
+      "eligible_x": 74,
+      "common_FG_roots": 0,
+      "eligible_common_roots": [],
+      "matches_source_bound_plus_one": true
+    },
+    {
+      "branch": "Branch2_5",
+      "modulus": 125,
+      "abc": [
+        1,
+        -1633,
+        32963
+      ],
+      "all_x_tested": 125,
+      "eligible_x": 75,
+      "common_FG_roots": 0,
+      "eligible_common_roots": [],
+      "matches_source_bound_plus_one": true
+    }
+  ],
+  "large_prime_certificates": [
+    {
+      "branch": "branch1_2_29",
+      "abc": [
+        -1,
+        -65,
+        261
+      ],
+      "prime": 29,
+      "trial_division_prime": true,
+      "singular_representative": 15,
+      "K_mod_p": 14,
+      "linear_at_s_mod_p": 0,
+      "derivative_at_s_mod_p": 0,
+      "f_at_s_mod_p_squared": 754,
+      "same_source_residue": true
+    },
+    {
+      "branch": "branch1_2_103",
+      "abc": [
+        -1,
+        -65,
+        261
+      ],
+      "prime": 103,
+      "trial_division_prime": true,
+      "singular_representative": 30,
+      "K_mod_p": 20,
+      "linear_at_s_mod_p": 0,
+      "derivative_at_s_mod_p": 0,
+      "f_at_s_mod_p_squared": 3193,
+      "same_source_residue": true
+    },
+    {
+      "branch": "branch1_5_2687",
+      "abc": [
+        -1,
+        -408,
+        6912
+      ],
+      "prime": 2687,
+      "trial_division_prime": true,
+      "singular_representative": 1780,
+      "K_mod_p": 237,
+      "linear_at_s_mod_p": 0,
+      "derivative_at_s_mod_p": 0,
+      "f_at_s_mod_p_squared": 4288452,
+      "same_source_residue": true
+    },
+    {
+      "branch": "branch1_10_33403",
+      "abc": [
+        1,
+        -1633,
+        97763
+      ],
+      "prime": 33403,
+      "trial_division_prime": true,
+      "singular_representative": 22245,
+      "K_mod_p": 23603,
+      "linear_at_s_mod_p": 0,
+      "derivative_at_s_mod_p": 0,
+      "f_at_s_mod_p_squared": 82772634,
+      "same_source_residue": true
+    },
+    {
+      "branch": "branch2_5_15907",
+      "abc": [
+        1,
+        -1633,
+        32963
+      ],
+      "prime": 15907,
+      "trial_division_prime": true,
+      "singular_representative": 10581,
+      "K_mod_p": 6107,
+      "linear_at_s_mod_p": 0,
+      "derivative_at_s_mod_p": 0,
+      "f_at_s_mod_p_squared": 18802074,
+      "same_source_residue": true
+    }
+  ],
+  "counts": {
+    "small_theorems": 29,
+    "large_theorems": 12,
+    "masks": 6,
+    "small_models": 11,
+    "large_models": 5,
+    "mask_domain_checks": 2742,
+    "small_x_domain_checks": 3083
+  },
+  "semantic_review": [
+    "LocalSmall covers all y in each ZMod M, then all x with a square cubic value; the generic bridge needs only forward square coverage. No field inversion is used at composite prime powers.",
+    "Eleven moduli are p^(claimed gcd exponent+1), not the larger historical search modulus; direct complete residue checks verify the sharper certificate moduli.",
+    "LocalPrime derivative_square and linear_identity are exact ring identities. Prime divisibility and p not dividing 4 turn a common F/G zero into f=fprime=0 mod p; K nonzero mod p forces x=s mod p.",
+    "Second-order cubic Taylor identity plus p dividing derivative(s) fixes f(x) modulo p\u00b2. The supplied local-square congruence then forces p dividing y and hence p\u00b2 dividing f(s), contradicting the checked nonzero certificate. No extra assumption p dividing f(s) is needed.",
+    "All five constants/prime claims checked by independent trial division and modular integer arithmetic; no enumeration of p\u00b2 residues required.",
+    "These modules prove affine local exclusions conditional on a residue-ring curve equation or square congruence. They do not yet prove the rational unit-denominator chart, a complete global gcd/minimum-height bound, rank/saturation, or k=6 endpoint.",
+    "ordinary decide and norm_num create kernel-checkable proofs; maxHeartbeats/maxRecDepth affect resources only. No native_decide, external CAS premise, custom axiom or hidden proof placeholder used in these new proof bodies."
+  ],
+  "untrusted_exporter_scope": "Reads pinned JSON, generates all six square masks and eleven explicit finite statements; Lean obligations contain the data. Python assertions are discovery/checking support rather than mathematical assumptions in Lean.",
+  "extended_review_at_utc": "2026-10-27T14:21:41.441966+00:00",
+  "extended_source_hashes": {
+    "LcmSix/PointArithmetic.lean": "a8029ead466de21f96cbc8e929d98d93bbb9dfdfe0a67891a750d4c9a500f445",
+    "LcmSix/LocalNormalization.lean": "ca3177444a1266f180cfa2eb6b69783cc21f0023646f75dcc3e87112229dc4ae",
+    "LcmSix/LocalPrimeBridge.lean": "8af9dd90c298f8efaa944c8e4b07d1475a7dfedae7ccc1aae7930d2bed54e4de",
+    "LcmSix/LocalSupport.lean": "522665ec4e3f1bd1fb31c57fdf658972b1e2ae8ca9c41d9c529d2a6aafce48f9",
+    "LcmSix/StrongGcd.lean": "abcca2e5e565906583299e0158d67bc229979e8970dcd785ff0cf23887521eb5",
+    "LcmSix/StrongHeight.lean": "f96d96ab51d0eea35546cebc11d972e907d0d3e7eddf3a2e289a2806151c356c",
+    "docs/LOCAL_GCD.md": "fe88d9948904372d5faecf87c7f96cc99a78dc70a31a7c9391010a33b412c89f"
+  },
+  "extended_review": {
+    "verdict": "PASS: no mathematical or boundary defect found in the reviewed actual-point chain",
+    "reviewer_scope": "PointArithmetic, LocalNormalization, LocalPrimeBridge, LocalSupport, StrongGcd and the explanatory article were reviewed independently of their implementation. StrongHeight checks in this record are self-review; its generic argument was separately reviewed during integration. This is an internal audit, not an external referee report.",
+    "point_arithmetic": "Clearing y\u00b2=f(x) by q\u2074 yields an integer square through the existing rational-square/integer-square equivalence. Coprimality then proves square denominator; positivity excludes the negative-square alternative. No q!=0 premise is needed by the clearing lemma itself.",
+    "normalization": "F(p,q) is congruent to p\u2074 modulo q, so primitive p,q imply gcd(F,q)=1. Every divisor modulus of F makes q a proved unit in ZMod M. x=p/q and local y=w/q\u00b2 satisfy the cubic; multiplying quartics by q^-4 gives normalized F/G. This is valid at composite moduli without field cancellation.",
+    "large_prime_bridge": "Coprimality of ell with q is promoted to ell\u00b2. Representatives x.val,y.val,inverse.val yield integer congruences modulo ell\u00b2. The square relation retains ell\u00b2, while F/G need only divisibility by ell; the reduction and subtraction directions are correct. ell!=0 supplies the finite residue representation; no primality is silently assumed by the bridge.",
+    "support": "Prime-power divisibility criterion covers every prime power of d; resultant support restricts each prime to one of the four declared factors. Failure of p^(v+1)|d bounds exponents. Distinctness of the four primes is unnecessary for the generic statement. All four resultant factorizations and target products were independently multiplied and agree.",
+    "infinity_and_signs": "Actual infinity has primitiveRep=(1,0), square witness0 and duplication gcd1. It is included by the point case split and every strong bound. Signed intermediate integer p,q cause no loss in the homogeneous-square identity or coprime argument; actual affine q is the positive rational denominator.",
+    "strong_gcd_endpoints": "All four branch*_divisor_dvd statements quantify over actual Mathlib rational points with no local-square, normalization, support, or primitivity premise. Targets are144,14400,291600,32400. Full-group generation and the LCM endpoint are not asserted.",
+    "strong_height_endpoints": "Three generic statements explicitly require uniform actual-point gcd divisibility and D>0. Four concrete enclosures discharge that premise from StrongGcd for every point and every N. Four N=0 lower bounds give H(P)>=h(P)-log(32D)/3. Constants32D are4608,460800,9331200,1036800; the existing logC upper tail is unchanged. All eleven declarations built and passed explicit axiom/kernel checks.",
+    "article": "LOCAL_GCD.md agrees with the proof correspondence and actual-point scope. It credits the existing written/exact mathematics; it does not claim new mathematical priority, formalized tiny-box/global H>1/10, full-group generation, complete Lean k=6, or an all-k solution."
+  },
+  "strong_height_verification": {
+    "source_sha256": "f96d96ab51d0eea35546cebc11d972e907d0d3e7eddf3a2e289a2806151c356c",
+    "build_command": "lake --wfail build LcmSix.StrongHeight",
+    "build_exit": 0,
+    "build_jobs": 3409,
+    "axiom_command": "lake env lean ../verification/strong-height-20261027/Audit.lean",
+    "axiom_exit": 0,
+    "declarations": 11,
+    "axiom_allowlist": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kernel_command": "lake env leanchecker -v LcmSix.StrongHeight",
+    "kernel_exit": 0,
+    "logs": {
+      "build.log": "a5cc29647a68b7d74d7e5150ebad6ed5bfd29dcdc060a86eedcfa44e526d5d94",
+      "axioms.log": "dea7dd1f4e5413770d996f60b027eef1bcfedf5cfb1660b4c0e203e10e621d9d",
+      "kernel.log": "f98b942e2c96c64af54c0b189190b8f9de14d2939413d8244431c220939b551a",
+      "declarations.json": "8b2cdbe7e4e6db62d25cb716df39aeeccd1bf9e61e0b107b1c97ed72fae088f5"
+    }
+  },
+  "overall_scope_after_extension": "The completed stronger local gcd and actual-point canonical-height tail are unconditional. The finite tiny-box minimum-height exclusion, descent/saturation interpretation, analytic and residual Lean chain remain separate; these files do not close complete Lean k=6 or the all-length problem."
+}

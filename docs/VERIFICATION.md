@@ -36,7 +36,7 @@ This document verifies the auxiliary results in this repository. **There is no L
 
 The Lean proof of `defect_six` first proves a universal gcd-periodicity identity, then exhausts its 60 residue classes. This is a finite proof of an explicitly proved periodic formula, not a bounded search over interval starts. The small gcd case splits likewise follow proved uniform bounds on the gcd. Integer subtraction is used in Phi and the centered formulas, so natural subtraction cannot silently truncate a curve coefficient.
 
-`Audit.lean` now names 494 declarations: the previous 253 plus 241 for actual points, finite orbits, real logarithms, height intervals, rational matrices and unconditional subgroup endpoints. Earlier dated checkpoints below retain their historical counts. `scripts/check_axioms.py` runs Lean, requires exactly those reports, and rejects every dependency outside `propext`, `Classical.choice`, and `Quot.sound`. The parser also recognizes Lean's explicit "does not depend on any axioms" output for the new arithmetic declarations; the allowed dependency set is unchanged; no `sorryAx`, custom mathematical axiom, unproved key assumption, `Lean.ofReduceBool`, or CAS certificate appears in their dependency reports.
+`Audit.lean` now names 573 declarations: the previous 494 plus 79 for integer square witnesses, local residue exclusions, unit normalization, strong actual-point gcd bounds and their height tails. Earlier dated checkpoints below retain their historical counts. `scripts/check_axioms.py` runs Lean, requires exactly those reports, and rejects every dependency outside `propext`, `Classical.choice`, and `Quot.sound`. The parser also recognizes Lean's explicit "does not depend on any axioms" output for the new arithmetic declarations; the allowed dependency set is unchanged; no `sorryAx`, custom mathematical axiom, unproved key assumption, `Lean.ofReduceBool`, or CAS certificate appears in their dependency reports.
 
 ## Toolchain and recorded checks
 
@@ -411,3 +411,55 @@ the original checkpoint's obsolete rank-status wording. That checker was rerun
 with exit 0; its output and command are in
 `verification/numerical-small-height-scope.log` and
 `verification/numerical-small-height-scope-record.json`.
+
+## Strong local gcd and height tails: 27 October 2026 evening
+
+Eight new modules add 79 explicitly audited declarations, bringing the
+current library to 573 declarations and 39 project modules.
+
+| Module | Audited declarations | Scope |
+| --- | ---: | --- |
+| PointArithmetic | 4 | Cleared integer square and square x-denominator |
+| LocalSmall | 29 | Six square masks and eleven complete residue exclusions |
+| LocalPrime | 12 | Polynomial identities and five large-prime exclusions |
+| LocalNormalization | 5 | Genuine units and normalization of square witnesses |
+| LocalPrimeBridge | 6 | Prime-square normalization and integer lifts |
+| LocalSupport | 6 | Prime-power support assembly |
+| StrongGcd | 6 | Square witness on every actual point and four unconditional divisor bounds |
+| StrongHeight | 11 | Actual-group stronger defect and finite-height tails |
+
+The exact endpoint types and proof correspondence are in
+[LOCAL_GCD.md](LOCAL_GCD.md). The four strong gcd theorems quantify every
+actual rational point, including infinity. The four concrete height
+`enclosure` theorems additionally quantify every natural iteration N.
+No local-square, primality, table, denominator-unit, support or divisor
+premise remains in these concrete endpoints. The corresponding generic
+helper theorems display their premises explicitly.
+
+The new finite checks use ordinary `decide`; large-prime and polynomial
+obligations use normal kernel-replayed arithmetic. The explicit audit
+retains the same three-standard-axiom whitelist. No `native_decide`,
+`Lean.ofReduceBool`, custom mathematical axiom or unproved numerical
+assumption is accepted. Source scanning alone is not the correctness test.
+The independent arithmetic review checks all 2742 square inputs and 3083
+cubic inputs in the eleven residue tests, and separately verifies the five
+large-prime certificates. The review also checks the unit-normalization,
+infinity and prime-square/prime transfer boundaries. Its scope and hashes
+are in `verification/local-independent-review.json`.
+
+The 56-file manifest `verification/local-source-hashes.json` fixes all
+proof sources, relevant exporters, toolchain, dependency manifest, audit
+and CI workflow. Of the preceding 47-file numerical manifest, only the
+root import list, explicit audit list and CI workflow change. All earlier
+mathematical Lean files and original certificate inputs are unchanged.
+The new exporter is `python3 scripts/export_local_small.py`; it is also
+included in CI. The global minimum-height tiny-box step and subsequent
+full-generation/analytic/residual connections remain outside Lean.
+
+The working checkout completed all 3622 build jobs with warnings treated as
+errors, passed all 573 explicit axiom reports, replayed all 39 project
+modules through `leanchecker`, and reproduced the local table exporter.
+All commands exited zero; logs and timings are in `verification/local-*.log`
+and `local-working-record.json`. The manifest remained byte-identical
+throughout those checks. A separate clean-source record follows this
+source checkpoint.

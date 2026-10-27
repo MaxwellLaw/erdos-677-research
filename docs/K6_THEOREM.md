@@ -69,7 +69,7 @@ lemmas, integer height-certificate algebra, the universal integer lattice
 argument, all 25 concrete lattice-distance certificates, conditional
 real rounding-error transfer, and an abstract saturation bridge. The
 [verification table](VERIFICATION.md) names their exact types and scopes.
-There are 494 explicit audited declarations, using only standard logical axioms. The later
+There are 573 explicit audited declarations, using only standard logical axioms. The later
 [coordinate-height formalization](../cas/height-bounds/LEAN_DYNAMICS.md) also
 proves the actual four gcd-normalized dynamical limits, geometric errors,
 uniqueness, and H-h<5, with all polynomial and divisor premises discharged.
@@ -81,7 +81,7 @@ finite Gram expansion, with prior Mathlib formalizations explicitly credited.
 
 The [numerical Gram connection](NUMERICAL_GRAM.md) now proves all actual subgroup lower bounds and integer independence, with every numerical premise discharged.
 
-The remaining strong local gcd bounds,
+The [strong actual-point local gcd bounds and height tails](LOCAL_GCD.md) are also kernel checked. The remaining tiny-box/global minimum-height argument,
 David's theorem, elliptic integration, Kummer descent,
 number-field completeness, actual finite reductions and the full residual
 computation are documented mathematics with exact arithmetic outside Lean.

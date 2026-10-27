@@ -169,9 +169,14 @@ obligation. Replay and clean-checkout evidence, including dependency-cache
 reuse, are recorded in [VERIFICATION.md](VERIFICATION.md).
 
 The independent written/exact k=6 proof remains completed. Its remaining Lean
-layers include the stronger local gcd/minimum-height argument, number-field
+layers include the tiny-box/global minimum-height argument, number-field
 and descent interpretation, full saturation, elliptic integrals and effective
 analytic bounds, and the complete residual exclusion. Arbitrary k remains
 unresolved, with the previously documented unbounded transport branching.
 No whole-problem awards PR or claim is justified by this fixed-length
 formalization checkpoint.
+
+The subsequent [local gcd layer](LOCAL_GCD.md) has now formalized the strong
+actual-point gcd bound and the sharper height tail. This does not alter the
+241-declaration numerical contribution or its certificate data. Its 494/31
+counts above describe the morning checkpoint, not the current project total.

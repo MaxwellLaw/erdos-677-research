@@ -286,6 +286,7 @@ The 34 Bernstein leaves, complete real-chart coverage and universal quartic
 lower bounds from section 2 are now kernel checked in
 `LcmSix/DuplicationCertificates.lean`. The associated logarithmic transfer
 and canonical coordinate dynamics are described in
-[LEAN_DYNAMICS.md](../height-bounds/LEAN_DYNAMICS.md). This does not formalize
-the strong local-square gcd bound, tiny-box exhaustion, global minimum-height
-argument or lattice-index proof in the other sections of this document.
+[LEAN_DYNAMICS.md](../height-bounds/LEAN_DYNAMICS.md). The subsequent [local gcd formalization](../../docs/LOCAL_GCD.md) also proves
+the strong local-square gcd bound for every actual rational point and the
+sharper canonical-height tail. Tiny-box exhaustion, the global minimum-height
+argument and the lattice-index proof in the other sections remain outside Lean.

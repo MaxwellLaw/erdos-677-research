@@ -54,9 +54,10 @@ assumes a Magma rank, class-group or full-basis flag.
 ## Remaining fixed-length obligations
 
 1. Develop a complete Lean endpoint for all n>=0 and m>=n+6. The current
-   494 audited declarations cover the reductions, integral lattice certificates,
-   actual group heights, canonical pairing and numerical subgroup bounds.
-   The stronger local gcd/minimum-height argument and analytic, descent,
+   573 audited declarations cover the reductions, integral lattice certificates,
+   actual group heights, canonical pairing, numerical subgroup bounds, strong
+   actual-point local gcd bounds and the resulting sharper height tails.
+   The tiny-box/global minimum-height argument and analytic, descent,
    saturation and residual chain remain outside Lean and must be proved
    or replaced there.
 2. Continue source/priority checks and address substantive external review.
@@ -180,3 +181,22 @@ height, descent/full-saturation interpretations, elliptic-logarithm analysis
 and residual exclusion. The uniform problem is unchanged: unbounded local
 complement products and branching remain possible under known necessary
 conditions. No additional collision enumeration was performed as research.
+
+
+## Strong local gcd formalization, 2026-10-27 evening
+
+[The new local layer](LOCAL_GCD.md) proves the four strong gcd divisibilities
+for every actual rational elliptic point, including infinity, and the sharper
+canonical-height tails. Integer square witnesses, genuine units modulo prime
+powers, all eleven small residue exclusions, five large-prime exclusions and
+prime-support assembly are kernel checked. Eight modules add 79 explicit
+audited declarations, bringing the total to 573 across 39 project modules.
+The next height obligation is tiny-box completeness and the global nonzero
+minimum `H(P)>1/10`; it must not be confused with the now completed local gcd
+layer or with the already completed numerical subgroup lower bounds.
+
+The external recheck found only administrative closure of awards PR #4288
+for unanswered source-hosting format requirements. No mathematical assessment
+or eligibility change was made. The original all-length problem remains
+open, JSP-000550 remains outside the current MathDB pilot, and no solution
+PR or award claim is justified by this fixed-length contribution.

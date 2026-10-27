@@ -189,3 +189,26 @@ and matrix connection to the existing subgroup height lower bounds, including
 integer independence in Lean. It is not new canonical-height theory or a
 claim to first formalization. The original all-length problem remains
 unresolved, so no awards solution PR or whole-problem claim is submitted.
+
+
+## 27 October 2026 evening recheck
+
+At awards commit `c06d67a66a8ba426c68e475eff22ee98a86f4e75`, the applicable
+rules and catalog blobs remain unchanged. JSP-000550 is still Erdős #677,
+outside the MathDB pilot, with the original full-quantifier requirement.
+The Erdős page still has eight discussion comments and no proof claim.
+The relevant Formal Conjectures and Mathlib source blobs are unchanged.
+The current original research repository has no external review or PR.
+
+[PR #4288 was closed, unmerged, on 27 October at 09:10:49 UTC](https://github.com/TheJustinSunPrize/awards/pull/4288#issuecomment-6437945721).
+Its head remains `3ea4d41bf3fb45fb9e522542a09c6ae042c3aebb`. The maintainer
+explicitly described administrative cleanup after more than 30 days without
+a response to the external-source hosting requirement. This was not a
+mathematical correctness, attribution or award decision and did not reset
+priority. The earlier wrong-problem source audit is unaffected.
+
+The all-state search covered six full-date query groups and seventeen updated
+query groups. No independently verified new solution or qualifying whole-
+problem contribution was found by those queries. This is search evidence,
+not a worldwide priority assertion. Exact checked versions are recorded in
+`verification/local-monitor.json`.

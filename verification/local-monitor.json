@@ -1,0 +1,243 @@
+{
+  "checked_at_utc": "2026-10-27T14:01:37.738215+00:00",
+  "source_evidence": {
+    "oct27-pm-monitor-sources.json": {
+      "sha256": "6577f6874ef6f6ddaba2cf1d661b272543c7628f2de716636ece7c0c83d3a215",
+      "checked_at_utc": "2026-10-27T14:00:27.595415+00:00"
+    },
+    "oct27-pm-monitor-rest.json": {
+      "sha256": "26737d6c3a8bc769339b5dbdd5a361f00e4bb825149e14fe41e5a0f6721044a0",
+      "checked_at_utc": "2026-10-27T13:59:58.186569+00:00"
+    }
+  },
+  "heads": {
+    "MaxwellLaw/erdos-677-research": "7a9142bdaf6fae4ca24635f06f29664c2ad2d263",
+    "TheJustinSunPrize/awards": "c06d67a66a8ba426c68e475eff22ee98a86f4e75",
+    "google-deepmind/formal-conjectures": "c0c538071a21b36d15f70f5998370eb6a4c31c97",
+    "leanprover-community/mathlib4": "0383cdfb1fadc615e95807a617506e0a4e8a4707",
+    "qrdlgit/erdos677": "d64211ecdc02693a11a7bf0468be10f06b6ec48d",
+    "KDDavis91/erdos677-curve-visualisation": "117a1039ab675ab8c3b8c9bda025080a860b3af1",
+    "HuanHuanHuanFFF/lean-math-lab": "4ec38151ebb2db566f52c23c1efa677778b55627"
+  },
+  "blobs": [
+    {
+      "repo": "TheJustinSunPrize/awards",
+      "path": "CONTRIBUTING.md",
+      "ref": "c06d67a66a8ba426c68e475eff22ee98a86f4e75",
+      "sha": "a1444535f721828524ad1e6689c5a7bf6ab1bcb4"
+    },
+    {
+      "repo": "TheJustinSunPrize/awards",
+      "path": ".github/PULL_REQUEST_TEMPLATE.md",
+      "ref": "c06d67a66a8ba426c68e475eff22ee98a86f4e75",
+      "sha": "97bcca1687029819621b37bec25fec3af52f42ad"
+    },
+    {
+      "repo": "TheJustinSunPrize/awards",
+      "path": "docs/award-process.md",
+      "ref": "c06d67a66a8ba426c68e475eff22ee98a86f4e75",
+      "sha": "86d01189244568cfc55d966f72225c8fac4df53d"
+    },
+    {
+      "repo": "TheJustinSunPrize/awards",
+      "path": ".github/ISSUE_TEMPLATE/claim-award.yml",
+      "ref": "c06d67a66a8ba426c68e475eff22ee98a86f4e75",
+      "sha": "ecc98aae0b66743a7836086b96c0a7b79bb228b8"
+    },
+    {
+      "repo": "TheJustinSunPrize/awards",
+      "path": "problems/mathdb-pilot.md",
+      "ref": "c06d67a66a8ba426c68e475eff22ee98a86f4e75",
+      "sha": "6321c22f775ef050060b0dd4253124a338057b7e"
+    },
+    {
+      "repo": "TheJustinSunPrize/awards",
+      "path": "problems/mathdb-pilot.json",
+      "ref": "c06d67a66a8ba426c68e475eff22ee98a86f4e75",
+      "sha": "c4b400372057a3f8a72ac0cfa99a9c7406cca451"
+    },
+    {
+      "repo": "TheJustinSunPrize/awards",
+      "path": "docs/verification.md",
+      "ref": "c06d67a66a8ba426c68e475eff22ee98a86f4e75",
+      "sha": "30cce06b9817102690e6e07c73338ebdd490154e"
+    },
+    {
+      "repo": "TheJustinSunPrize/awards",
+      "path": "docs/attribution.md",
+      "ref": "c06d67a66a8ba426c68e475eff22ee98a86f4e75",
+      "sha": "e57aeac5d6a69c0c28031a749c85423187c251e0"
+    },
+    {
+      "repo": "google-deepmind/formal-conjectures",
+      "path": "FormalConjectures/ErdosProblems/677.lean",
+      "ref": "c0c538071a21b36d15f70f5998370eb6a4c31c97",
+      "sha": "303699d56147eb8edd96b0c493dd2b1e53af23e3"
+    },
+    {
+      "repo": "leanprover-community/mathlib4",
+      "path": "Mathlib/NumberTheory/Height/EllipticCurve.lean",
+      "ref": "0383cdfb1fadc615e95807a617506e0a4e8a4707",
+      "sha": "54b6e06874f7cc02737408c4f53927359178a5cc"
+    },
+    {
+      "repo": "leanprover-community/mathlib4",
+      "path": "Mathlib/AlgebraicGeometry/EllipticCurve/Affine/AddSubMap.lean",
+      "ref": "0383cdfb1fadc615e95807a617506e0a4e8a4707",
+      "sha": "6cd5a611346561a80b729551fb6218f870966463"
+    },
+    {
+      "repo": "TheJustinSunPrize/awards",
+      "path": "problems/catalog-0501-0600.md",
+      "ref": "c06d67a66a8ba426c68e475eff22ee98a86f4e75",
+      "sha": "1adf510bd9492acb7caf72ffc7c29900be1f45c8"
+    },
+    {
+      "repo": "rjwalters/lean-genius",
+      "path": "proofs/Proofs/Erdos677Problem.lean",
+      "ref": null,
+      "sha": "39fa22955c71e3259394c52cbcf6a1da1b742c2b"
+    }
+  ],
+  "own": {
+    "runs": {
+      "kind": "own",
+      "label": "runs",
+      "exit_code": 0,
+      "runs": [
+        {
+          "id": 40453881697,
+          "head_sha": "7a9142bdaf6fae4ca24635f06f29664c2ad2d263",
+          "status": "completed",
+          "conclusion": "success",
+          "html_url": "https://github.com/MaxwellLaw/erdos-677-research/actions/runs/40453881697",
+          "updated_at": "2026-10-27T05:14:55Z"
+        },
+        {
+          "id": 40453562492,
+          "head_sha": "7490e9a263293d706b912ad478d66c68e87b42d7",
+          "status": "completed",
+          "conclusion": "success",
+          "html_url": "https://github.com/MaxwellLaw/erdos-677-research/actions/runs/40453562492",
+          "updated_at": "2026-10-27T05:13:17Z"
+        },
+        {
+          "id": 40341099799,
+          "head_sha": "aab4b03a6d346f48e91a1b78d385db30c6382e0d",
+          "status": "completed",
+          "conclusion": "success",
+          "html_url": "https://github.com/MaxwellLaw/erdos-677-research/actions/runs/40341099799",
+          "updated_at": "2026-10-26T14:39:02Z"
+        }
+      ]
+    },
+    "issues": {
+      "kind": "own",
+      "label": "issues",
+      "exit_code": 0,
+      "items": [
+        {
+          "number": 1,
+          "html_url": "https://github.com/MaxwellLaw/erdos-677-research/issues/1",
+          "title": "Research tracking: formalize the length-six proof and pursue all lengths",
+          "state": "open",
+          "updated_at": "2026-10-27T05:15:56Z",
+          "comments": 8
+        }
+      ]
+    },
+    "prs": {
+      "kind": "own",
+      "label": "prs",
+      "exit_code": 0,
+      "items": []
+    }
+  },
+  "original_site": {
+    "method": "Live Chrome CUA after web403; read-only temporary tab closed",
+    "urls": [
+      "https://www.erdosproblems.com/677",
+      "https://www.erdosproblems.com/forum/thread/677",
+      "https://www.erdosproblems.com/forum/thread/677/proof-claims"
+    ],
+    "comments": 8,
+    "proof_expositions": 0,
+    "proof_claims": 0,
+    "latest_post": 5214,
+    "latest_displayed_date": "22:59 on 02 Apr 2026",
+    "claims_literal": "No proof claims have been submitted yet.",
+    "posting_suspended": true
+  },
+  "external_change": {
+    "kind": "administrative closure of existing competing PR",
+    "url": "https://github.com/TheJustinSunPrize/awards/pull/4288",
+    "state": "closed",
+    "merged": false,
+    "updated_at": "2026-10-27T09:10:49Z",
+    "unchanged_head_sha": "3ea4d41bf3fb45fb9e522542a09c6ae042c3aebb",
+    "new_comment_id": 6437945721,
+    "substantive_mathematical_claim": false,
+    "comments": {
+      "comments": [
+        {
+          "url": "https://github.com/TheJustinSunPrize/awards/pull/4288#issuecomment-5797719891",
+          "body": "Thank you for your Lean proof submission! We apologize that our earlier submission instructions were not clear enough and for the extra work this causes.\n\n**Please do not submit Lean source code directly to our repository.** Instead, please:\n\n1. Open a new PR following the [latest PR template](https://github.com/TheJustinSunPrize/awards/blob/main/.github/PULL_REQUEST_TEMPLATE.md) and complete the required fields. Host your Lean source code in your own public repository and provide its URL, branch, and full commit SHA.\n2. Link this original PR in your new submission to preserve the submission history.\n3. Once the new PR is open, please close this PR with a link to the replacement.\n\n**Resubmitting will not reset your priority for award consideration.** We will assess priority based on the original source-code submission time or the verifiable completion time of the proof in your repository, as applicable—not the date of the replacement PR.\n\nThank you for your understanding and your contribution!",
+          "user": {
+            "login": "Federico2014",
+            "name": "Federico2014",
+            "email": null,
+            "avatar_url": "https://avatars.githubusercontent.com/u/8458217?v=4",
+            "id": 8458217
+          },
+          "id": 5797719891,
+          "pull_request_review_id": null,
+          "in_reply_to_id": null,
+          "created_at": null,
+          "updated_at": null,
+          "review": null,
+          "side": null,
+          "line": null,
+          "start_line": null,
+          "path": null,
+          "body_html": "<p dir=\"auto\">Thank you for your Lean proof submission! We apologize that our earlier submission instructions were not clear enough and for the extra work this causes.</p>\n<p dir=\"auto\"><strong>Please do not submit Lean source code directly to our repository.</strong> Instead, please:</p>\n<ol dir=\"auto\">\n<li>Open a new PR following the <a href=\"https://github.com/TheJustinSunPrize/awards/blob/main/.github/PULL_REQUEST_TEMPLATE.md\">latest PR template</a> and complete the required fields. Host your Lean source code in your own public repository and provide its URL, branch, and full commit SHA.</li>\n<li>Link this original PR in your new submission to preserve the submission history.</li>\n<li>Once the new PR is open, please close this PR with a link to the replacement.</li>\n</ol>\n<p dir=\"auto\"><strong>Resubmitting will not reset your priority for award consideration.</strong> We will assess priority based on the original source-code submission time or the verifiable completion time of the proof in your repository, as applicable—not the date of the replacement PR.</p>\n<p dir=\"auto\">Thank you for your understanding and your contribution!</p>"
+        },
+        {
+          "url": "https://github.com/TheJustinSunPrize/awards/pull/4288#issuecomment-6437945721",
+          "body": "Following up on our [submission-format notice](https://github.com/TheJustinSunPrize/awards/pull/4288#issuecomment-5797719891) from 2026-09-23: more than 30 days have passed without a substantive reply or further commits to this PR. The current diff still commits Lean source directly to this repository, so we are closing this PR as an administrative cleanup.\n\nYou are welcome to open a replacement using the [latest PR template](https://github.com/TheJustinSunPrize/awards/blob/main/.github/PULL_REQUEST_TEMPLATE.md). Host the Lean source in your own public repository and provide its URL, branch, full commit SHA, proof-file path, target theorem and correspondence to the original problem. Link this original PR in the replacement.\n\n**Closing this PR does not reset your priority for award consideration.** Priority will be assessed from the original source-code submission time or the verifiable proof-completion time, as applicable. This administrative closure makes no mathematical-correctness, attribution or award determination.",
+          "user": {
+            "login": "Federico2014",
+            "name": "Federico2014",
+            "email": null,
+            "avatar_url": "https://avatars.githubusercontent.com/u/8458217?v=4",
+            "id": 8458217
+          },
+          "id": 6437945721,
+          "pull_request_review_id": null,
+          "in_reply_to_id": null,
+          "created_at": null,
+          "updated_at": null,
+          "review": null,
+          "side": null,
+          "line": null,
+          "start_line": null,
+          "path": null,
+          "body_html": "<p dir=\"auto\">Following up on our <a href=\"https://github.com/TheJustinSunPrize/awards/pull/4288#issuecomment-5797719891\" data-hovercard-type=\"pull_request\" data-hovercard-url=\"/TheJustinSunPrize/awards/pull/4288/hovercard\">submission-format notice</a> from 2026-09-23: more than 30 days have passed without a substantive reply or further commits to this PR. The current diff still commits Lean source directly to this repository, so we are closing this PR as an administrative cleanup.</p>\n<p dir=\"auto\">You are welcome to open a replacement using the <a href=\"https://github.com/TheJustinSunPrize/awards/blob/main/.github/PULL_REQUEST_TEMPLATE.md\">latest PR template</a>. Host the Lean source in your own public repository and provide its URL, branch, full commit SHA, proof-file path, target theorem and correspondence to the original problem. Link this original PR in the replacement.</p>\n<p dir=\"auto\"><strong>Closing this PR does not reset your priority for award consideration.</strong> Priority will be assessed from the original source-code submission time or the verifiable proof-completion time, as applicable. This administrative closure makes no mathematical-correctness, attribution or award determination.</p>"
+        }
+      ],
+      "url": "https://github.com/TheJustinSunPrize/awards/issues/4288",
+      "title": "TheJustinSunPrize/awards Issue #4288 comments",
+      "display_url": "https://github.com/TheJustinSunPrize/awards/issues/4288",
+      "display_title": "TheJustinSunPrize/awards Issue #4288 comments"
+    }
+  },
+  "scope": {
+    "audited_lean_declarations": 494,
+    "lean_modules": 31,
+    "mathematical_k6_proved": true,
+    "complete_lean_k6": false,
+    "all_k_resolved": false,
+    "whole_problem_award_eligibility": false
+  },
+  "assessment": "No actionable own-repository review, CI failure, new complete competing result, or eligibility/rule change. Existing awards PR4288 received administrative closure only; source head unchanged. Other watched heads stable. FormalConjectures and Mathlib advanced unrelated main commits, with all inspected relevant source blobs unchanged.",
+  "mathdb_jsp550_present": false
+}
