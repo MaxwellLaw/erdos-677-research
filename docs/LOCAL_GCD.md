@@ -71,8 +71,8 @@ not empirical bounded searches for rational points.
 This is new formalization of the already published written/exact local
 argument in [SMALL_HEIGHT.md](../cas/saturation/SMALL_HEIGHT.md), not a new
 claim to mathematical priority. The stronger height tail serves the next
-minimum-height layer. The tiny-box exhaustion and the global conclusion
-`H(P)>1/10` for nonzero P have **not** been formalized by these files.
+minimum-height layer. The subsequent [minimum-height proof](MINIMUM_HEIGHT.md) now completes
+the box exhaustion and proves `H(P)>1/10` for nonzero P.
 Full-group generation, descent, saturation interpretation, elliptic
 integration, the effective analytic bound and the complete residual-to-LCM
 chain still lack a complete Lean connection. The written/exact k=6 theorem

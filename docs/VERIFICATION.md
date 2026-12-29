@@ -36,7 +36,7 @@ This document verifies the auxiliary results in this repository. **There is no L
 
 The Lean proof of `defect_six` first proves a universal gcd-periodicity identity, then exhausts its 60 residue classes. This is a finite proof of an explicitly proved periodic formula, not a bounded search over interval starts. The small gcd case splits likewise follow proved uniform bounds on the gcd. Integer subtraction is used in Phi and the centered formulas, so natural subtraction cannot silently truncate a curve coefficient.
 
-`Audit.lean` now names 573 declarations: the previous 494 plus 79 for integer square witnesses, local residue exclusions, unit normalization, strong actual-point gcd bounds and their height tails. Earlier dated checkpoints below retain their historical counts. `scripts/check_axioms.py` runs Lean, requires exactly those reports, and rejects every dependency outside `propext`, `Classical.choice`, and `Quot.sound`. The parser also recognizes Lean's explicit "does not depend on any axioms" output for the new arithmetic declarations; the allowed dependency set is unchanged; no `sorryAx`, custom mathematical axiom, unproved key assumption, `Lean.ofReduceBool`, or CAS certificate appears in their dependency reports.
+`Audit.lean` now names 598 declarations, with 25 additions for the finite coordinate boxes, height gap and torsion-freeness since the 573-declaration checkpoint. Earlier dated checkpoints below retain their historical counts. `scripts/check_axioms.py` runs Lean, requires exactly those reports, and rejects every dependency outside `propext`, `Classical.choice`, and `Quot.sound`. The parser also recognizes Lean's explicit "does not depend on any axioms" output for the new arithmetic declarations; the allowed dependency set is unchanged; no `sorryAx`, custom mathematical axiom, unproved key assumption, `Lean.ofReduceBool`, or CAS certificate appears in their dependency reports.
 
 ## Toolchain and recorded checks
 
@@ -415,7 +415,7 @@ with exit 0; its output and command are in
 ## Strong local gcd and height tails: 27 October 2026 evening
 
 Eight new modules add 79 explicitly audited declarations, bringing the
-current library to 573 declarations and 39 project modules.
+library at that checkpoint to 573 declarations and 39 project modules.
 
 | Module | Audited declarations | Scope |
 | --- | ---: | --- |
@@ -475,3 +475,20 @@ also passed. All 56 source hashes matched and the clone remained clean.
 The [execution record](../verification/local-clean-record.json) and adjacent
 `local-clean-*.log` files come from this completed run. The interrupted
 October checkout provided no objects or test results to the new run.
+
+## Global height gap and torsion-freeness, 30 December 2026
+
+[MinimumBox](../LcmSix/MinimumBox.lean) adds nine declarations for the
+exhaustive two-step inequalities. [MinimumHeightBounds](../LcmSix/MinimumHeightBounds.lean)
+adds five for the logarithmic cutoffs and extraction of primitive coordinates.
+[MinimumHeight](../LcmSix/MinimumHeight.lean) adds eleven, including four
+global nonidentity point bounds and four torsion-freeness results.
+The endpoints require only nonidentity for the positive gap, or a positive
+multiplier and vanishing multiple for torsion-freeness.
+
+The working build completed 3625 jobs with warnings treated as errors.
+All 598 explicit axiom reports passed with the unchanged whitelist.
+The [60-file source manifest](../verification/minimum-source-hashes.json)
+extends the previous manifest with these modules and the independent
+rational checker. The [proof note](MINIMUM_HEIGHT.md) explains the
+mathematical role of the finite checks and the scope of the conclusions.

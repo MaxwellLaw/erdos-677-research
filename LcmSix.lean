@@ -36,3 +36,6 @@ import LcmSix.LocalPrimeBridge
 import LcmSix.LocalSupport
 import LcmSix.StrongGcd
 import LcmSix.StrongHeight
+import LcmSix.MinimumBox
+import LcmSix.MinimumHeightBounds
+import LcmSix.MinimumHeight

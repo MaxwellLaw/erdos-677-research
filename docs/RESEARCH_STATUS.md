@@ -54,10 +54,10 @@ assumes a Magma rank, class-group or full-basis flag.
 ## Remaining fixed-length obligations
 
 1. Develop a complete Lean endpoint for all n>=0 and m>=n+6. The current
-   573 audited declarations cover the reductions, integral lattice certificates,
+   598 audited declarations cover the reductions, integral lattice certificates,
    actual group heights, canonical pairing, numerical subgroup bounds, strong
-   actual-point local gcd bounds and the resulting sharper height tails.
-   The tiny-box/global minimum-height argument and analytic, descent,
+   actual-point local gcd bounds, sharper height tails, the minimum-height
+   theorem and torsion-freeness. The regulator, index, analytic, descent,
    saturation and residual chain remain outside Lean and must be proved
    or replaced there.
 2. Continue source/priority checks and address substantive external review.
@@ -191,7 +191,7 @@ canonical-height tails. Integer square witnesses, genuine units modulo prime
 powers, all eleven small residue exclusions, five large-prime exclusions and
 prime-support assembly are kernel checked. Eight modules add 79 explicit
 audited declarations, bringing the total to 573 across 39 project modules.
-The next height obligation is tiny-box completeness and the global nonzero
+At that checkpoint the next height obligation was tiny-box completeness and the global nonzero
 minimum `H(P)>1/10`; it must not be confused with the now completed local gcd
 layer or with the already completed numerical subgroup lower bounds.
 
@@ -200,3 +200,18 @@ for unanswered source-hosting format requirements. No mathematical assessment
 or eligibility change was made. The original all-length problem remains
 open, JSP-000550 remains outside the current MathDB pilot, and no solution
 PR or award claim is justified by this fixed-length contribution.
+
+## 30 December 2026
+
+The [minimum-height layer](MINIMUM_HEIGHT.md) proves the strict global gap
+for nonidentity points and excludes rational torsion on all four models.
+Its 25 declarations use the actual primitive-coordinate dynamics twice
+on every element of four finite boxes. No assumption about an imported
+point list enters the proof. The regulator and index comparison, finite
+reduction and descent interpretations, and analytic and residual links
+remain distinct formalization tasks.
+
+The [new literature review](PRIOR_WORK.md) records Julsgaard's fixed-length
+preprint and its citation of the October proof, other length-six work,
+and the current scope of the public reduction files. The reviewed results
+leave the unrestricted question open.

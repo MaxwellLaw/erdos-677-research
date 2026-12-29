@@ -169,7 +169,7 @@ obligation. Replay and clean-checkout evidence, including dependency-cache
 reuse, are recorded in [VERIFICATION.md](VERIFICATION.md).
 
 The independent written/exact k=6 proof remains completed. Its remaining Lean
-layers include the tiny-box/global minimum-height argument, number-field
+layers include the regulator and index argument, number-field
 and descent interpretation, full saturation, elliptic integrals and effective
 analytic bounds, and the complete residual exclusion. Arbitrary k remains
 unresolved, with the previously documented unbounded transport branching.

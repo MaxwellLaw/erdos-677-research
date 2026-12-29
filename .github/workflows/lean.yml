@@ -35,6 +35,8 @@ jobs:
           python3 scripts/export_gram_certificates.py
       - name: Local square certificate correspondence
         run: python3 scripts/export_local_small.py
+      - name: Independent rational tangent checks for the height boxes
+        run: python3 scripts/verify_minimum_box.py
       - name: Independent exact-arithmetic sanity checks
         run: python3 scripts/verify_reduction.py
       - name: Exact rational height certificates

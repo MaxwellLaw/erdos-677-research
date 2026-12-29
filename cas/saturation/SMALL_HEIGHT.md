@@ -288,5 +288,6 @@ lower bounds from section 2 are now kernel checked in
 and canonical coordinate dynamics are described in
 [LEAN_DYNAMICS.md](../height-bounds/LEAN_DYNAMICS.md). The subsequent [local gcd formalization](../../docs/LOCAL_GCD.md) also proves
 the strong local-square gcd bound for every actual rational point and the
-sharper canonical-height tail. Tiny-box exhaustion, the global minimum-height
-argument and the lattice-index proof in the other sections remain outside Lean.
+sharper canonical-height tail. The [formal minimum-height proof](../../docs/MINIMUM_HEIGHT.md)
+checks every coordinate pair in the boxes without a square filter and proves
+the minimum and torsion-freeness. The lattice-index proof remains outside Lean.
