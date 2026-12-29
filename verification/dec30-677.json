@@ -1,0 +1,57 @@
+{
+  "checked_utc": "2026-12-29T23:11:22.208198+00:00",
+  "scope": "One dated review of public primary sources, theorem statements and repository contents. No third-party full verifier or proof build was run. No claim of exhaustive discovery or global priority.",
+  "site": {
+    "url": "https://www.erdosproblems.com/677",
+    "discussion": "https://www.erdosproblems.com/forum/discuss/677",
+    "claims": "https://www.erdosproblems.com/forum/thread/677/proof-claims",
+    "live_browser_observation": "The site labels the discussion and claims as archived content. The question still uses equal lengths, m >= n + k. All eight comments are dated March or April 2026. No proof claim is listed. An archived count cannot settle the current literature.",
+    "comments": 8,
+    "claims_count": 0,
+    "latest_comment": "https://www.erdosproblems.com/forum/thread/677#post-5214",
+    "latest_comment_date": "2026-04-02"
+  },
+  "formal_conjectures": {
+    "url": "https://github.com/google-deepmind/formal-conjectures/blob/b42a5b46ac502db3ae1d58bfa2e1fb0558ec12f1/FormalConjectures/ErdosProblems/677.lean",
+    "blob": "303699d56147eb8edd96b0c493dd2b1e53af23e3",
+    "read_scope": "The unchanged quantified erdos_677 is categorized research open with a placeholder. The closed examples concern different lengths."
+  },
+  "julsgaard": {
+    "author": "Thomas Julsgaard",
+    "title": "Erdős’s least common multiple problem for block lengths five and six",
+    "version": "aiXiv 2612.03214v1",
+    "paper": "https://aixiv.online/pdf/2612.03214v1",
+    "scope": "Theorem 1.1 covers k=5 and k=6 with n >= 0 and m >= n+k. The proof on page 21 invokes Corollary 2.6, Proposition 4.5 and Proposition 3.2(b) at length six. The manuscript explicitly leaves length seven open.",
+    "citation_pages": [
+      "https://aixiv.online/pdf/2612.03214v1#page=2",
+      "https://aixiv.online/pdf/2612.03214v1#page=32"
+    ],
+    "historical_note": "Page 2 describes MaxwellLaw's October 24–25 length-six proof as earlier, distinguishes its enumeration over coefficient vectors from Julsgaard's search over n, and explicitly disclaims verification or peer review of that earlier work. Reference [24] on page 32 cites the MaxwellLaw repository at 4c848899. This is third-party attribution history only.",
+    "cited_source": "https://github.com/MaxwellLaw/erdos-677-research/commit/4c848899628476f8de7fcc9129780de1c0633f58",
+    "original_k6_commit": "https://github.com/T-Julsgaard/Erdos677/commit/6af786b19d1deaa5d3b270e7dac40bb32e047e3c",
+    "git_commit_time": "2026-11-27T21:12:38Z",
+    "paper_reported_repo_public_utc": "2026-11-28T21:24:00Z",
+    "original_material": "Research notes, integer dual vectors and Python/Magma verifiers. The git timestamp does not establish public availability.",
+    "checked_head": "a81ae3e2cba9c05200dad6be2e576f235a57fd03",
+    "k6_lean": "https://github.com/T-Julsgaard/Erdos677/blob/a81ae3e2cba9c05200dad6be2e576f235a57fd03/src/lean/length-six/Erdos677.erdos_677.R2.H2.R1.H2.R2.lean#L143",
+    "k6_lean_blob": "0b50d5ad0b6bf66fcc545192597d703d5ec3c53f",
+    "k6_lean_scope": "Theorem main requires H1 (the cubic non-equality with both carry factors for all disjoint length-six blocks) and H2 (the original question for all k >= 7). The proof includes window6 and uses the imported length-five reduction. The two hypotheses are not discharged in this file.",
+    "k5_lean": "https://github.com/T-Julsgaard/Erdos677/blob/a81ae3e2cba9c05200dad6be2e576f235a57fd03/src/lean/length-five/Erdos677.erdos_677.R2.H2.R1.H1.R1.lean#L70",
+    "k5_lean_scope": "Theorem main takes four explicit product-ratio exclusions H1 through H4."
+  },
+  "other_public_material": [
+    {
+      "url": "https://hexagonmath.org/pdf/2612.05245v1",
+      "scope": "Sarvesh Kapre, Separation and prime powers in disjoint blocks with equal least common multiples, December 15, 2026. Theorem 1 and Corollary 2 claim necessary conditions including a prime power above 18k and separation at least 17k+2. The analytic and finite inputs of the Lean reduction are separate. The paper leaves the general question open."
+    },
+    {
+      "url": "https://isitsolved.com/journal/2612.01630/erdos-677-init-only-lean-4-14-0-and-formal-conjectures-tier",
+      "scope": "The explicit summary describes selected lengths, adjacent blocks and restricted shifts and explicitly disclaims a proof of the full theorem."
+    },
+    {
+      "url": "https://arxiv.org/abs/2410.09138",
+      "scope": "Stijn Cambie's result concerns unequal-length inequalities, separate from #677."
+    }
+  ],
+  "assessment": "No full all-length solution or counterexample was verified in this review. The new independent publication and its historical attribution deserve acknowledgement. Complete Lean k=6 remains unestablished by the third-party files inspected."
+}

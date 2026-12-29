@@ -463,3 +463,15 @@ All commands exited zero; logs and timings are in `verification/local-*.log`
 and `local-working-record.json`. The manifest remained byte-identical
 throughout those checks. A separate clean-source record follows this
 source checkpoint.
+
+### Clean replay completed 30 December 2026
+
+A new detached clone of `ed4874248173e0060229fcc7b0a00ecb01984ff4`
+started without project objects. Only the pinned dependency directory was
+linked. All nine dependency revisions were checked. The clean build
+completed 3622 jobs, all 573 declaration reports passed, and the set of
+39 replayed modules exactly matched the project. The local square exporter
+also passed. All 56 source hashes matched and the clone remained clean.
+The [execution record](../verification/local-clean-record.json) and adjacent
+`local-clean-*.log` files come from this completed run. The interrupted
+October checkout provided no objects or test results to the new run.

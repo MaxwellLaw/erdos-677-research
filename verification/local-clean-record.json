@@ -1,0 +1,56 @@
+{
+  "source_sha": "ed4874248173e0060229fcc7b0a00ecb01984ff4",
+  "started_at_utc": "2026-12-29T23:08:34.025137+00:00",
+  "dependency_cache": "Only pinned .lake/packages linked. No initial project build objects.",
+  "pinned_dependency_revisions_checked": 9,
+  "lean": "Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "python": "3.14.6",
+  "commands": [
+    {
+      "name": "build",
+      "command": [
+        "lake",
+        "--wfail",
+        "build"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 246.522
+    },
+    {
+      "name": "axioms",
+      "command": [
+        "python3",
+        "scripts/check_axioms.py"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 4.405
+    },
+    {
+      "name": "kernel",
+      "command": [
+        "lake",
+        "env",
+        "leanchecker",
+        "-v",
+        "LcmSix"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 83.557
+    },
+    {
+      "name": "export",
+      "command": [
+        "python3",
+        "scripts/export_local_small.py"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 0.13
+    }
+  ],
+  "tracked_clean": true,
+  "source_hash_count": 56,
+  "source_hashes_match": true,
+  "project_modules_replayed": 39,
+  "explicit_axiom_reports": 573,
+  "finished_at_utc": "2026-12-29T23:14:09.061730+00:00"
+}

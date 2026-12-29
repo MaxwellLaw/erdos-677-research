@@ -1,0 +1,294 @@
+{
+  "checked_at_utc": "2026-12-29 23:10:51 UTC",
+  "repository": "TheJustinSunPrize/awards",
+  "main": "f6ef7124a8569d2549c2614c6cf64e8da9b32d5e",
+  "prior_main": "c06d67a66a8ba426c68e475eff22ee98a86f4e75",
+  "files": [
+    {
+      "path": "CONTRIBUTING.md",
+      "sha": "33035cb6ee2cb4df5d0e98268dcb94496fbec14e",
+      "changed_since_oct27": true
+    },
+    {
+      "path": ".github/PULL_REQUEST_TEMPLATE.md",
+      "sha": "97bcca1687029819621b37bec25fec3af52f42ad",
+      "changed_since_oct27": false
+    },
+    {
+      "path": "docs/award-process.md",
+      "sha": "bbb5eb1e7b8eb67f0a348c7151a4d1cac91d67c4",
+      "changed_since_oct27": true
+    },
+    {
+      "path": ".github/ISSUE_TEMPLATE/claim-award.yml",
+      "sha": "ecc98aae0b66743a7836086b96c0a7b79bb228b8",
+      "changed_since_oct27": false
+    },
+    {
+      "path": "problems/mathdb-pilot.md",
+      "sha": "314ee12a8169401adfac3fe00dae8ad29ebc11c5",
+      "changed_since_oct27": true
+    },
+    {
+      "path": "problems/mathdb-pilot.json",
+      "sha": "c4b400372057a3f8a72ac0cfa99a9c7406cca451",
+      "changed_since_oct27": false
+    },
+    {
+      "path": "docs/verification.md",
+      "sha": "30cce06b9817102690e6e07c73338ebdd490154e",
+      "changed_since_oct27": false
+    },
+    {
+      "path": "docs/attribution.md",
+      "sha": "e57aeac5d6a69c0c28031a749c85423187c251e0",
+      "changed_since_oct27": false
+    },
+    {
+      "path": "problems/catalog-0501-0600.md",
+      "sha": "1adf510bd9492acb7caf72ffc7c29900be1f45c8",
+      "changed_since_oct27": false
+    }
+  ],
+  "catalog": {
+    "id": "JSP-000550",
+    "problem": "Erdős 677, disjoint equal-length consecutive intervals and their LCMs",
+    "current_status": "Open",
+    "lean_proof": "No",
+    "eligible_to_claim": "No",
+    "pilot": false
+  },
+  "rules_delta": [
+    "The legacy candidate stage leaves a role Unclaimed. Only transfer into the confirmed award register changes that role to Claimed.",
+    "The pilot register Markdown update records JSP-000007 Lean as Awarded. The list of pilot IDs in JSON is unchanged.",
+    "The original full-solution requirement still applies. Fixed k=6 and auxiliary Lean layers do not qualify."
+  ],
+  "awards_prs": [
+    {
+      "number": 4846,
+      "html_url": "https://github.com/TheJustinSunPrize/awards/pull/4846",
+      "state": "closed",
+      "merged": false,
+      "closed_at": "2026-11-30T15:37:35Z",
+      "updated_at": "2026-11-30T15:37:35Z",
+      "review_comments": 0,
+      "comments": 1,
+      "sha": "87c18a10c27026fe13265e45428a8f93b23790f4",
+      "reviews": []
+    },
+    {
+      "number": 4288,
+      "html_url": "https://github.com/TheJustinSunPrize/awards/pull/4288",
+      "state": "closed",
+      "merged": false,
+      "closed_at": "2026-10-27T09:10:49Z",
+      "updated_at": "2026-10-27T09:10:49Z",
+      "review_comments": 0,
+      "comments": 2,
+      "sha": "3ea4d41bf3fb45fb9e522542a09c6ae042c3aebb",
+      "reviews": []
+    },
+    {
+      "number": 3543,
+      "html_url": "https://github.com/TheJustinSunPrize/awards/pull/3543",
+      "state": "closed",
+      "merged": false,
+      "closed_at": "2026-09-23T08:05:25Z",
+      "updated_at": "2026-09-23T08:05:25Z",
+      "review_comments": 0,
+      "comments": 0,
+      "sha": "444cb93213541f2864b8581ece5b17efbd9def49",
+      "reviews": []
+    }
+  ],
+  "scope_notes": {
+    "2412": "JSP-000677. The diff contains four proofs of True.",
+    "2582": "JSP-000677. The diff addresses totient preimages.",
+    "3298": "JSP-000677. The diff changes the totient entry and adds elementary integer examples. The separately cited plby Erdos677 file returned HTTP 404.",
+    "3543": "The submitted diff contains elementary prime and integer examples only.",
+    "4288": "The selected Erdos550.erdos_550 is a Ramsey statement about trees.",
+    "4846": "Closed without merge on 2026-11-30. The selected theorem jsp550 checks two closed numerical examples only."
+  },
+  "source_4846": {
+    "url": "https://github.com/qzxuwenlong/jsp-lean-solutions/blob/c67915b1e14145c696c647a40af4b2fb8faa878a/jsp550.lean",
+    "sha": "c318ae179c531d75a4f914dfae5e04a64869a18d"
+  },
+  "comment_4846": "https://github.com/TheJustinSunPrize/awards/pull/4846#issuecomment-6332538906",
+  "source_4288": {
+    "url": "https://github.com/plby/lean-proofs/blob/8822f7ddef30fadbd92e1c6ab4ed897af356af5e/src/latest/ErdosProblems/Erdos550/Main.lean",
+    "sha": "e3844d57c5d90cc7d9bea61ed00b347d24e68541"
+  },
+  "formal_conjectures": {
+    "head": "b42a5b46ac502db3ae1d58bfa2e1fb0558ec12f1",
+    "path": "FormalConjectures/ErdosProblems/677.lean",
+    "blob": "303699d56147eb8edd96b0c493dd2b1e53af23e3",
+    "scope": "The main quantifier is unchanged and the proof remains a placeholder. PR #8441 proposes additional statements."
+  },
+  "related_work": {
+    "url": "https://github.com/tharunekam/math-work/pull/133",
+    "merged_to": "tharunekam/math-work main",
+    "merged_at": "2026-12-04T10:53:43Z",
+    "merge_commit": "2b797ac2c8d2b124e245c28d9e79206d0a22b7e3",
+    "worker_commit": "dc080f8a8ce6916fd473d8c0d04c9170819e2889",
+    "readme": "https://github.com/tharunekam/math-work/blob/dc080f8a8ce6916fd473d8c0d04c9170819e2889/research/math-fleet/workers/w12/jsp-000550/six-term/README.md",
+    "readme_blob": "701723c52c3954220a4dbae5607c5fe1ac187dd8",
+    "lean": "https://github.com/tharunekam/math-work/blob/dc080f8a8ce6916fd473d8c0d04c9170819e2889/research/math-fleet/workers/w12/jsp-000550/lean/SixDefectReduction.lean",
+    "lean_blob": "002f4b1ae1e307b1c6aa19712740bf64a6485f7c",
+    "scope": "The paper reports the same three overlapping k=6 pairs, using Magma bases and Gaudron's logarithm theorem. The inspected six_centered_collision_unique theorem reduces an equality for n<m to a unique ratio. No end-to-end Lean proof is claimed. This scope check did not rerun the external arithmetic. The authors' research issue #59 is separate from awards."
+  },
+  "all_state_queries": [
+    {
+      "query": "repo:TheJustinSunPrize/awards \"JSP-000550\"",
+      "total": 3,
+      "incomplete": false,
+      "results": [
+        "https://github.com/TheJustinSunPrize/awards/pull/4288",
+        "https://github.com/TheJustinSunPrize/awards/pull/3543",
+        "https://github.com/TheJustinSunPrize/awards/pull/4846"
+      ]
+    },
+    {
+      "query": "repo:TheJustinSunPrize/awards \"JSP000550\"",
+      "total": 0,
+      "incomplete": false,
+      "results": []
+    },
+    {
+      "query": "repo:TheJustinSunPrize/awards \"Erdos677\"",
+      "total": 3,
+      "incomplete": false,
+      "results": [
+        "https://github.com/TheJustinSunPrize/awards/pull/2582",
+        "https://github.com/TheJustinSunPrize/awards/pull/2412",
+        "https://github.com/TheJustinSunPrize/awards/pull/3298"
+      ]
+    },
+    {
+      "query": "repo:TheJustinSunPrize/awards Erdos 677 in:title,body",
+      "total": 6,
+      "incomplete": false,
+      "results": [
+        "https://github.com/TheJustinSunPrize/awards/issues/1353",
+        "https://github.com/TheJustinSunPrize/awards/pull/2582",
+        "https://github.com/TheJustinSunPrize/awards/pull/4622",
+        "https://github.com/TheJustinSunPrize/awards/pull/3298",
+        "https://github.com/TheJustinSunPrize/awards/issues/1400",
+        "https://github.com/TheJustinSunPrize/awards/pull/382"
+      ]
+    },
+    {
+      "query": "repo:TheJustinSunPrize/awards Erdős 677 in:title,body",
+      "total": 6,
+      "incomplete": false,
+      "results": [
+        "https://github.com/TheJustinSunPrize/awards/issues/1353",
+        "https://github.com/TheJustinSunPrize/awards/pull/2582",
+        "https://github.com/TheJustinSunPrize/awards/pull/4622",
+        "https://github.com/TheJustinSunPrize/awards/pull/3298",
+        "https://github.com/TheJustinSunPrize/awards/issues/1400",
+        "https://github.com/TheJustinSunPrize/awards/pull/382"
+      ]
+    },
+    {
+      "query": "repo:TheJustinSunPrize/awards \"equal-length\"",
+      "total": 11,
+      "incomplete": false,
+      "results": [
+        "https://github.com/TheJustinSunPrize/awards/pull/5829",
+        "https://github.com/TheJustinSunPrize/awards/pull/4846",
+        "https://github.com/TheJustinSunPrize/awards/pull/3543",
+        "https://github.com/TheJustinSunPrize/awards/pull/3559",
+        "https://github.com/TheJustinSunPrize/awards/pull/723",
+        "https://github.com/TheJustinSunPrize/awards/issues/776",
+        "https://github.com/TheJustinSunPrize/awards/pull/1952",
+        "https://github.com/TheJustinSunPrize/awards/pull/755",
+        "https://github.com/TheJustinSunPrize/awards/pull/5865",
+        "https://github.com/TheJustinSunPrize/awards/pull/5962",
+        "https://github.com/TheJustinSunPrize/awards/pull/513"
+      ]
+    },
+    {
+      "query": "repo:TheJustinSunPrize/awards \"LCM collision\"",
+      "total": 0,
+      "incomplete": false,
+      "results": []
+    },
+    {
+      "query": "repo:TheJustinSunPrize/awards \"Prime-Power Transport\"",
+      "total": 0,
+      "incomplete": false,
+      "results": []
+    },
+    {
+      "query": "repo:TheJustinSunPrize/awards \"Danesh\" \"Bianchetti\"",
+      "total": 0,
+      "incomplete": false,
+      "results": []
+    },
+    {
+      "query": "repo:TheJustinSunPrize/awards \"erdos-677-research\"",
+      "total": 0,
+      "incomplete": false,
+      "results": []
+    },
+    {
+      "query": "repo:TheJustinSunPrize/awards \"erdosproblems.com/677\"",
+      "total": 1,
+      "incomplete": false,
+      "results": [
+        "https://github.com/TheJustinSunPrize/awards/pull/3298"
+      ]
+    },
+    {
+      "query": "repo:TheJustinSunPrize/awards \"qrdlgit\"",
+      "total": 0,
+      "incomplete": false,
+      "results": []
+    },
+    {
+      "query": "repo:TheJustinSunPrize/awards \"erdos677-curve-visualisation\"",
+      "total": 0,
+      "incomplete": false,
+      "results": []
+    },
+    {
+      "query": "repo:google-deepmind/formal-conjectures \"ErdosProblems/677\"",
+      "total": 4,
+      "incomplete": false,
+      "results": [
+        "https://github.com/google-deepmind/formal-conjectures/pull/8441",
+        "https://github.com/google-deepmind/formal-conjectures/issues/8440",
+        "https://github.com/google-deepmind/formal-conjectures/pull/2946",
+        "https://github.com/google-deepmind/formal-conjectures/issues/872"
+      ]
+    },
+    {
+      "query": "\"JSP-000550\" updated:>=2026-10-27",
+      "total": 5,
+      "incomplete": false,
+      "results": [
+        "https://github.com/tharunekam/math-work/issues/59",
+        "https://github.com/MaxwellLaw/erdos-677-research/issues/1",
+        "https://github.com/tharunekam/math-work/pull/133",
+        "https://github.com/TheJustinSunPrize/awards/pull/4288",
+        "https://github.com/TheJustinSunPrize/awards/pull/4846"
+      ]
+    }
+  ],
+  "other_global_query": {
+    "query": "\"Erdos677\" updated:>=2026-10-27",
+    "found": 183,
+    "repos": {
+      "lefttosolve2/open-math-agents": 162,
+      "yinxu25/lts-watch": 13,
+      "Svyable/unsolved-math-lab": 1,
+      "grandchallenge/MATH-PROGRAMME": 4,
+      "tharunekam/math-work": 1,
+      "the-omega-institute/trureturing": 1,
+      "1337isnot1337/solved-conjectures": 1
+    },
+    "exact": [],
+    "method": "Checked both result pages for exact filename or root theorem titles. Many sublemma batches matched. No independent review of every sublemma is claimed."
+  },
+  "scope_limit": "These all-state searches and selected proof-source readings do not establish worldwide priority or rule out undiscovered results."
+}

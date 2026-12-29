@@ -212,3 +212,43 @@ query groups. No independently verified new solution or qualifying whole-
 problem contribution was found by those queries. This is search evidence,
 not a worldwide priority assertion. Exact checked versions are recorded in
 `verification/local-monitor.json`.
+
+## 30 December 2026 recheck
+
+Thomas Julsgaard's [preprint, Theorem 1.1](https://aixiv.online/pdf/2612.03214v1)
+reports the cases k=5 and k=6. Its [historical discussion on page 2](https://aixiv.online/pdf/2612.03214v1#page=2)
+and reference [24] identify this repository's [October length-six proof](https://github.com/MaxwellLaw/erdos-677-research/commit/4c848899628476f8de7fcc9129780de1c0633f58).
+The author explicitly says the earlier proof was not independently checked
+there. This records a citation and the author's account of public timing.
+It supplies no referee verdict or worldwide priority determination.
+
+Both projects use four elliptic curves and effective logarithm bounds. The
+last search in the preprint ranges over the earlier start, whereas our
+certificate enumerates bounded coefficient vectors. The inspected
+[Lean reduction](https://github.com/T-Julsgaard/Erdos677/blob/a81ae3e2cba9c05200dad6be2e576f235a57fd03/src/lean/length-six/Erdos677.erdos_677.R2.H2.R1.H2.R2.lean#L143)
+retains hypotheses on the length-six cubic and the cases k≥7.
+
+A separate [six-term classification](https://github.com/tharunekam/math-work/blob/dc080f8a8ce6916fd473d8c0d04c9170819e2889/research/math-fleet/workers/w12/jsp-000550/six-term/README.md)
+reports the same three overlapping pairs. Its Lean reduction leaves the
+global point exclusion to a separate argument. Sarvesh Kapre's
+[separation preprint](https://hexagonmath.org/pdf/2612.05245v1) gives
+necessary conditions for a hypothetical collision. No third-party full
+computation was repeated in this source review.
+
+The [Erdős discussion](https://www.erdosproblems.com/forum/discuss/677)
+and [claim page](https://www.erdosproblems.com/forum/thread/677/proof-claims)
+were marked archived. They showed eight comments and no claim. The
+[Formal Conjectures statement](https://github.com/google-deepmind/formal-conjectures/blob/b42a5b46ac502db3ae1d58bfa2e1fb0558ec12f1/FormalConjectures/ErdosProblems/677.lean)
+still has an open endpoint. The [three public reduction paths](https://lefttosolve.com/p/Erdos677.erdos_677)
+also had unresolved premises. These checks did not establish an all-length
+solution or counterexample.
+
+At [awards revision f6ef7124](https://github.com/TheJustinSunPrize/awards/tree/f6ef7124a8569d2549c2614c6cf64e8da9b32d5e),
+JSP-000550 remained outside the MathDB pilot and required a full solution.
+[PR #4846](https://github.com/TheJustinSunPrize/awards/pull/4846) closed
+without merge on 30 November. All three exact-ID PRs from the October review
+are now closed and unmerged. The revised award process distinguishes
+candidate notice from a confirmed award. This project remains ineligible
+for a whole-problem claim. The checked sources and exact revisions appear in
+[the literature record](../verification/dec30-677.json) and
+[the awards record](../verification/dec30-awards.json).
