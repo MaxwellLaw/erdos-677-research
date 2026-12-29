@@ -492,3 +492,24 @@ The [60-file source manifest](../verification/minimum-source-hashes.json)
 extends the previous manifest with these modules and the independent
 rational checker. The [proof note](MINIMUM_HEIGHT.md) explains the
 mathematical role of the finite checks and the scope of the conclusions.
+
+### Clean replay of the minimum-height proof
+
+The [fresh-clone record](../verification/minimum-clean-record.json) and
+adjacent `minimum-clean-*.log` files cover source
+`77d1f771e38244b0c3c146505074225f8a03c661`.
+With nine pinned dependency revisions checked and only their package
+directory reused, 3625 build jobs completed, all 598 declarations passed
+the axiom audit and the kernel replayed precisely the 42 project modules.
+The rational checker agreed on all 11,018 input pairs. All 60 hashes
+matched and tracked files were unchanged.
+
+## Gram determinants, 30 December 2026
+
+[RegulatorBounds](../LcmSix/RegulatorBounds.lean) adds two absolute
+product error lemmas, a determinant upper bound, identification with the
+actual Gram determinant and four branch endpoints. These preclude a
+displayed determinant of 8/5 or higher. See the
+[mathematical explanation](MINIMUM_HEIGHT.md#determinants-of-the-displayed-triples).
+The [61-file manifest](../verification/regulator-source-hashes.json)
+adds this module and updates the import and audit lists.

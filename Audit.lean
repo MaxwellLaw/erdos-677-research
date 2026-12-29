@@ -606,3 +606,11 @@ import LcmSix
 #print axioms LcmSix.MinimumHeight.branch1_10_no_torsion
 #print axioms LcmSix.MinimumHeight.branch2_5_minimum
 #print axioms LcmSix.MinimumHeight.branch2_5_no_torsion
+#print axioms LcmSix.RegulatorBounds.product_error
+#print axioms LcmSix.RegulatorBounds.triple_error
+#print axioms LcmSix.RegulatorBounds.det3_upper
+#print axioms LcmSix.RegulatorBounds.gram_det
+#print axioms LcmSix.RegulatorBounds.branch1_2_regulator_lt
+#print axioms LcmSix.RegulatorBounds.branch1_5_regulator_lt
+#print axioms LcmSix.RegulatorBounds.branch1_10_regulator_lt
+#print axioms LcmSix.RegulatorBounds.branch2_5_regulator_lt

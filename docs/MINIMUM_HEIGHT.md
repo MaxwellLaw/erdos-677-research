@@ -75,7 +75,25 @@ The Python output is not used by Lean. Verification records are listed
 in [VERIFICATION.md](VERIFICATION.md).
 
 This completes the positive height gap and torsion-freeness. The remaining
-group-generation argument includes the regulator and index comparison,
+group-generation argument includes the index comparison,
 finite reduction certificates and rank interpretation. The analytic and
 residual steps still need their Lean connections. The complete length-six
 Lean endpoint and the all-length question remain open in this project.
+
+## Determinants of the displayed triples
+
+[RegulatorBounds](../LcmSix/RegulatorBounds.lean) bounds each of the four
+actual pairing determinants by 8/5, strictly. The normalization is the
+canonical height of the x-coordinate. For entries x, y, z with signed
+midpoints a, b, c and absolute error radii r, s, t, the error in xyz
+around abc is at most
+
+    (|a| + r)(|b| + s)(|c| + t) − |abc|.
+
+Expanding the product about the midpoints proves this even for repeated
+entries. Apply the inequality to the six signed determinant terms,
+counting the two equal positive off-diagonal products separately.
+The four branch proofs use the actual point and sum intervals, then
+check strict rational inequalities. The determinant refers to the
+displayed subgroup. Passing to the full group's regulator requires the
+separate comparison of lattices and the rank argument.

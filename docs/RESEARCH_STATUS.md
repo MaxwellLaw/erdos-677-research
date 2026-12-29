@@ -54,10 +54,11 @@ assumes a Magma rank, class-group or full-basis flag.
 ## Remaining fixed-length obligations
 
 1. Develop a complete Lean endpoint for all n>=0 and m>=n+6. The current
-   598 audited declarations cover the reductions, integral lattice certificates,
+   606 audited declarations cover the reductions, integral lattice certificates,
    actual group heights, canonical pairing, numerical subgroup bounds, strong
    actual-point local gcd bounds, sharper height tails, the minimum-height
-   theorem and torsion-freeness. The regulator, index, analytic, descent,
+   theorem, torsion-freeness and the displayed Gram determinant bounds.
+   The index, analytic, descent,
    saturation and residual chain remain outside Lean and must be proved
    or replaced there.
 2. Continue source/priority checks and address substantive external review.
@@ -207,7 +208,8 @@ The [minimum-height layer](MINIMUM_HEIGHT.md) proves the strict global gap
 for nonidentity points and excludes rational torsion on all four models.
 Its 25 declarations use the actual primitive-coordinate dynamics twice
 on every element of four finite boxes. No assumption about an imported
-point list enters the proof. The regulator and index comparison, finite
+point list enters the proof. Lean also proves the four displayed Gram determinants are below 8/5.
+The index comparison, finite
 reduction and descent interpretations, and analytic and residual links
 remain distinct formalization tasks.
 

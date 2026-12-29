@@ -39,3 +39,4 @@ import LcmSix.StrongHeight
 import LcmSix.MinimumBox
 import LcmSix.MinimumHeightBounds
 import LcmSix.MinimumHeight
+import LcmSix.RegulatorBounds
