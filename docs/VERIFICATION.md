@@ -513,3 +513,12 @@ displayed determinant of 8/5 or higher. See the
 [mathematical explanation](MINIMUM_HEIGHT.md#determinants-of-the-displayed-triples).
 The [61-file manifest](../verification/regulator-source-hashes.json)
 adds this module and updates the import and audit lists.
+
+The [clean replay](../verification/regulator-clean-record.json) of
+`2b20471c1bfa86799d3b2a9929bbc3f6f6e158ea` and adjacent
+`regulator-clean-*.log` files record the integrated results. Starting
+without project objects and reusing only the pinned packages, the build
+completed 3626 jobs and the 606 explicit axiom checks passed. The kernel
+replayed the exact set of 43 project modules. The independent two-step
+checker passed again. All 61 hashes and nine dependency revisions matched,
+and no tracked file changed in the detached checkout.

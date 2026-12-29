@@ -252,3 +252,25 @@ candidate notice from a confirmed award. This project remains ineligible
 for a whole-problem claim. The checked sources and exact revisions appear in
 [the literature record](../verification/dec30-677.json) and
 [the awards record](../verification/dec30-awards.json).
+
+### Stronger results on the ownership graph
+
+Thomas Julsgaard's [version 3 archive](https://doi.org/10.6084/m9.figshare.35163202.v3)
+and its [section on prime-power links](https://github.com/T-Julsgaard/Erdos677/blob/a81ae3e2cba9c05200dad6be2e576f235a57fd03/src/research/RESEARCH.md#L1300-L1360)
+give a stronger eventual necessity than the degree-three result in our
+October note. For each fixed k ≥ 5 and fixed cutoff C ≥ k−1, every pair
+of positions must have a link beyond a computable threshold. Taking C = k
+gives our cutoff. The stated bounds for fixed positive ε have exponents
+1/k − ε and 1/k + ε. The omitted-root series construction already occurs
+there. We make no new claim for this method or for eventual full support.
+
+The December manuscript [*Equal LCMs of disjoint blocks*, Theorem F](https://github.com/Ethan-prog-netizen/erdos-677-partial-results-2026-12/blob/d99f88b116363d7368f333fd7855248c8886ad88/ep677/Erdos_677_Partial_Results.tex#L1260-L1296)
+also describes quantitative full-grid estimates. Its quantity
+u = g / gcd(g, lcm(1,…,k)), with g = gcd(n+i,m+j), divides our packet
+H at that pair. Indeed, any prime whose exponent in g exceeds its
+exponent in lcm(1,…,k) has a common power above k. Each interval has a
+unique multiple of this power, so the maximal power in the common LCM
+must belong to the same pair. Conversely H divides g. These are written
+results from external sources. This review checked the correspondence
+of the definitions without rerunning their full arguments or code.
+The possibility of an actual collision with all links present remains.

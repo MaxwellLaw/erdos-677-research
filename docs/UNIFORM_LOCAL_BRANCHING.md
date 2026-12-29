@@ -298,3 +298,9 @@ inequalities, no CAS output and no finite collision enumeration. It is not
 Lean-formalized in this note and creates no whole-problem award eligibility.
 
 The exact inequalities, both vertex orientations, algebraic norm exponents and degree-zero/one boundary cases were reconstructed in separate internal review. This is not external referee approval. The inspected primary-paper SHA256 remains `99f3db586d45c66f87280a78466b191892a030ef4577309297acd6061aab5f3f`; no corresponding local two-edge quotient statement was found in that inspected source, which is not an exhaustive priority determination.
+
+## Subsequent literature
+
+For fixed k ≥ 5 a stronger eventual full-grid result is recorded in the
+[December literature review](PRIOR_WORK.md#stronger-results-on-the-ownership-graph).
+This October result retains its own explicit threshold and two-edge inequality.
